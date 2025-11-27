@@ -4,6 +4,7 @@ public class H2_main {
     public static void main(String[] args) {
         int[] a = {1,2,3};
         int[] b = {1,2,3};
+        compareArrays(a,b);
         System.out.println(compareArrays(a,b));
     }
     public static boolean compareArrays(int[] a, int[] b) {
